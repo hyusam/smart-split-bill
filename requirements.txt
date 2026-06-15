@@ -1,0 +1,9 @@
+torch
+torchvision
+transformers
+pillow
+sentencepiece
+python-dotenv
+groq
+jupyter
+streamlit
