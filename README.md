@@ -115,8 +115,8 @@ streamlit run main.py
 |---|---|---|
 | Inference time nota 1 | 1.55s | 1.04s |
 | Inference time nota 2 | 1.15s | 0.92s |
-| Akurasi item (nota 1) | 3/4 item benar | 4/4 item benar ✅ |
-| Akurasi item (nota 2) | 2/4 item benar | 3/4 item benar ✅ |
+| Akurasi item (nota 1) | 3/4 item benar | 4/4 item benar |
+| Akurasi item (nota 2) | 2/4 item benar | 3/4 item benar |
 | Format output | Fixed (CORD schema) | Fleksibel (custom JSON) |
 | Bahasa Indonesia | Buruk | Baik |
 | Struktur JSON | Tidak konsisten | Konsisten |
@@ -153,7 +153,7 @@ Donut memiliki keunggulan tidak membutuhkan internet setelah download pertama, n
 - Bergantung pada rate limit Groq free tier
 
 **Ide Improvement:**
-- Tambahkan preprocessing gambar (contrast enhancement, denoising) sebelum dikirim ke API
+- Pastikan foto jelas atau tambahkan preprocessing gambar (contrast enhancement, denoising) sebelum dikirim ke API
 - Tambahkan validasi hasil: cek apakah sum(items) == subtotal, jika tidak minta re-extract
 - Fine-tune model lokal khusus nota Indonesia sebagai fallback offline
 
