@@ -178,3 +178,8 @@ Donut memiliki keunggulan tidak membutuhkan internet setelah download pertama, n
 - Tambahkan fitur export ke PDF atau WhatsApp share
 - Gunakan `st.session_state` lebih robust atau database sederhana untuk persistence
 - Tambahkan fitur history transaksi
+
+---
+
+## Demo Video
+Lihat demo lengkap penggunaan aplikasi di folder "demo".
